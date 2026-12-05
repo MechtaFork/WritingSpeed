@@ -4,14 +4,14 @@
   "version": "1.1.2",
   "description": "WritingSpeed - offline typing speed test: time, words, texts, custom text and zen; six languages and code",
   "main": "main.js",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/WritingSpeed/",
+  "homepage": "https://mechtafork.github.io/WritingSpeed/",
   "private": true,
   "build": {
     "appId": "com.alexalesha.writingspeed",
     "productName": "WritingSpeed",
-    "copyright": "Copyright (c) 2026 ALEXalesha",
+    "copyright": "Copyright (c) 2026 MechtaFork",
     "electronVersion": "44.4.5",
     "directories": {
       "output": "dist",

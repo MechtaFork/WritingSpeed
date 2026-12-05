@@ -4,9 +4,9 @@
 
 **«Скорость печати» (WritingSpeed) - тест скорости печати одной страницей HTML. Работает без сервера и без интернета: откройте `index.html`, пользуйтесь на сайте или поставьте программу для Windows.**
 
-[**▶ Открыть на сайте →**](https://alexalesha.github.io/WritingSpeed/) &nbsp;·&nbsp; [Скачать для Windows](https://github.com/ALEXalesha/WritingSpeed/releases/latest) &nbsp;·&nbsp; [English version of this file](README.md)
+[**▶ Открыть на сайте →**](https://mechtafork.github.io/WritingSpeed/) &nbsp;·&nbsp; [Скачать для Windows](https://github.com/MechtaFork/WritingSpeed/releases/latest) &nbsp;·&nbsp; [English version of this file](README.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/ALEXalesha/WritingSpeed)](https://github.com/ALEXalesha/WritingSpeed/releases/latest) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://alexalesha.github.io/WritingSpeed/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/MechtaFork/WritingSpeed)](https://github.com/MechtaFork/WritingSpeed/releases/latest) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://mechtafork.github.io/WritingSpeed/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Код, тесты и документация этого проекта написаны Claude (Anthropic) в Claude Code. Идеи, проверка и решения - Алексей.
 
@@ -74,7 +74,7 @@
 ## Как запустить у себя
 
 - **Браузер:** откройте `index.html` в Chrome, Edge или Firefox. Всё внутри файла, ничего не скачивается.
-- **Программа для Windows:** `WritingSpeed-<версия>-Setup.exe` (ставится для текущего пользователя) или `WritingSpeed-<версия>-Portable.exe` (без установки) - в [Releases](https://github.com/ALEXalesha/WritingSpeed/releases). Окно помнит размер и место, версия - в заголовке.
+- **Программа для Windows:** `WritingSpeed-<версия>-Setup.exe` (ставится для текущего пользователя) или `WritingSpeed-<версия>-Portable.exe` (без установки) - в [Releases](https://github.com/MechtaFork/WritingSpeed/releases). Окно помнит размер и место, версия - в заголовке.
 - **Из исходников:** `npm install`, затем `npm start` (программа) или `npm run dist` (установщик и portable в `electron/dist`).
 
 Программа в `electron/` открывает тот же `index.html` - второй копии страницы нет.
@@ -99,7 +99,7 @@ node tests/mutate.js           # проверка проверок: сломан
 
 ## История
 
-«Скорость печати» сделана в сборнике [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) (папка `web/writing-speed`), где это первая программа в разделе «Программы» «Хаба» ([открыть там](https://alexalesha.github.io/)). Этот репозиторий несёт её вместе с историей коммитов.
+«Скорость печати» сделана в сборнике [Hub](https://github.com/MechtaFork/MechtaFork.github.io) (папка `web/writing-speed`), где это первая программа в разделе «Программы» «Хаба» ([открыть там](https://mechtafork.github.io/)). Этот репозиторий несёт её вместе с историей коммитов.
 
 ## Лицензия
 

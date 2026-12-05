@@ -4,9 +4,9 @@
 
 **WritingSpeed («Скорость печати») is a typing speed test in a single HTML page. It works with no server and no internet: open `index.html`, use it online, or install the Windows app.**
 
-[**▶ Try it online →**](https://alexalesha.github.io/WritingSpeed/) &nbsp;·&nbsp; [Download for Windows](https://github.com/ALEXalesha/WritingSpeed/releases/latest) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
+[**▶ Try it online →**](https://mechtafork.github.io/WritingSpeed/) &nbsp;·&nbsp; [Download for Windows](https://github.com/MechtaFork/WritingSpeed/releases/latest) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/ALEXalesha/WritingSpeed)](https://github.com/ALEXalesha/WritingSpeed/releases/latest) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://alexalesha.github.io/WritingSpeed/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/MechtaFork/WritingSpeed)](https://github.com/MechtaFork/WritingSpeed/releases/latest) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://mechtafork.github.io/WritingSpeed/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, testing and decisions - Alexey.
 
@@ -74,7 +74,7 @@ For Chinese, "input" (characters or pinyin) and "pinyin above characters" replac
 ## Run locally
 
 - **Browser:** open `index.html` in Chrome, Edge or Firefox. Everything is in the file; nothing is downloaded.
-- **Windows app:** take `WritingSpeed-<version>-Setup.exe` (installs for the current user) or `WritingSpeed-<version>-Portable.exe` (runs without installing) from [Releases](https://github.com/ALEXalesha/WritingSpeed/releases). The window remembers its size and place; the version is in the title.
+- **Windows app:** take `WritingSpeed-<version>-Setup.exe` (installs for the current user) or `WritingSpeed-<version>-Portable.exe` (runs without installing) from [Releases](https://github.com/MechtaFork/WritingSpeed/releases). The window remembers its size and place; the version is in the title.
 - **From source:** `npm install`, then `npm start` (the app) or `npm run dist` (setup and portable in `electron/dist`).
 
 The app in `electron/` loads the same `index.html` - there is no second copy of the page.
@@ -99,7 +99,7 @@ The page laws open `index.html` by its file address in headless Chromium, one at
 
 ## History
 
-WritingSpeed was made in the [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) collection (folder `web/writing-speed`), where it is the first program in the "Programs" section of the Hub ([open there](https://alexalesha.github.io/)). This repository carries it with its commit history.
+WritingSpeed was made in the [Hub](https://github.com/MechtaFork/MechtaFork.github.io) collection (folder `web/writing-speed`), where it is the first program in the "Programs" section of the Hub ([open there](https://mechtafork.github.io/)). This repository carries it with its commit history.
 
 ## Licence
 

@@ -3,12 +3,12 @@
   "version": "1.1.2",
   "private": true,
   "description": "WritingSpeed: offline typing speed test in one HTML page - time, words, texts, custom text and zen; seven languages (with Chinese) and code; WPM, accuracy, mistakes by key; Electron app for Windows",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/WritingSpeed/",
+  "homepage": "https://mechtafork.github.io/WritingSpeed/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ALEXalesha/WritingSpeed.git"
+    "url": "git+https://github.com/MechtaFork/WritingSpeed.git"
   },
   "scripts": {
     "start": "electron electron",
